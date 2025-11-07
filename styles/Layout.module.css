@@ -1,0 +1,65 @@
+.appWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px 18px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 22px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(16px);
+  position: sticky;
+  top: 16px;
+  z-index: 40;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.logoIcon {
+  font-size: 1.3rem;
+}
+
+.logoText {
+  letter-spacing: 0.03em;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  font-size: 0.98rem;
+}
+
+.nav a {
+  padding: 6px 12px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+  color: var(--muted);
+}
+
+.nav a:hover {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.main {
+  margin-top: 22px;
+}
+
+.footer {
+  margin-top: 26px;
+  padding: 14px 18px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-align: center;
+}
